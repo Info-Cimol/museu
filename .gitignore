@@ -1,0 +1,26 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+/logs/
+
+# Temporary and cache files
+/tmp/
+/temp/
+/writable/cache/
+/writable/logs/
+*.tmp
+*.swp
+*~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
